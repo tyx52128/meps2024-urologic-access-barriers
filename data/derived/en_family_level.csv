@@ -1,3 +1,0 @@
-"sample","n_family","weighted_family","mean_size","median_oop","mean_ref_age","ins_private","ins_public","ins_mixed","ins_unins","PROBPY42_pct","PROBPY42_pos","CRFMPY42_pct","CRFMPY42_pos","MEDDEBT42_pct","MEDDEBT42_pos","PYUNBL42_pct","PYUNBL42_pos"
-"Case families",301,4686832,1.99,1513,62.8,46,32.8,15.4,5.8,5.4,14,13.3,36,12.9,36,2.2,6
-"Control families",8057,138248235,1.73,720,51.1,59.2,24.1,6.8,9.9,7.6,622,12.9,982,14.1,1064,4,309

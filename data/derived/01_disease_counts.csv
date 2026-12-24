@@ -1,9 +1,0 @@
-﻿CCSR1X,label,records,persons,weighted_persons,mean_events_per_condition
-GEN004,UTI (N30/N39),575,563,8688170.0,3.14
-GEN005,Kidney/ureter stone (N20),157,155,2373986.0,3.82
-GEN012,BPH (N40),316,308,4305147.0,3.22
-GEN008,Urinary incontinence (R32),132,132,1659587.0,3.24
-GEN014,"ED, organic/neurogenic (N52)",83,83,1325085.0,1.65
-GEN020,Pelvic organ prolapse (N81),66,59,951204.0,6.14
-GEN007,Other bladder disorder (N32),151,149,1862891.0,3.23
-GEN016,Other/prostate disorder (N42),94,94,1351310.0,2.81

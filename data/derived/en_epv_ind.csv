@@ -1,9 +1,0 @@
-"outcome","variable","valid_n","positive"
-"bill_prob_pay","PROBPY42",322,14
-"bills_over_time","CRFMPY42",321,38
-"unable_pay","PYUNBL42",14,6
-"medical_debt","MEDDEBT42",320,39
-"delay_care","DLAYCA42",322,20
-"afford_care","AFRDCA42",322,4
-"delay_rx","DLAYPM42",322,17
-"afford_rx","AFRDPM42",322,13

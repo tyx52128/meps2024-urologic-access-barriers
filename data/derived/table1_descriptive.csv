@@ -1,5 +1,0 @@
-group,n_unweighted,n_weighted,age_mean,female_pct,hispanic_pct,white_pct,black_pct,asian_pct,private_pct,public_pct,uninsured_pct,poor_pct,edu_years_mean
-stone,115,1846272,53.7,56.6,12.3,80.5,4.0,0.4,44.8,17.5,4.2,11.5,13.5
-bph,210,2987693,70.6,0.0,9.6,71.3,7.0,8.8,17.5,5.1,0.0,7.1,13.8
-main2,322,4800257,64.1,21.8,10.7,74.7,5.9,5.7,28.1,9.9,1.6,8.9,13.7
-control,12529,229102899,45.6,51.5,20.1,55.7,12.9,7.7,60.2,14.0,8.2,10.0,13.6
