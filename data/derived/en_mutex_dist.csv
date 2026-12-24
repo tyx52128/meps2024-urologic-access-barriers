@@ -1,0 +1,13 @@
+layer,category,n,weighted_n,weighted_pct
+All,Both,359,5784516,2.47
+All,Care only,784,14796931,6.33
+All,Medication only,293,4682392,2.0
+All,Neither,11415,208639316,89.2
+Cases,Both,8,112636,2.35
+Cases,Care only,13,190294,3.96
+Cases,Medication only,9,144969,3.02
+Cases,Neither,292,4352359,90.67
+Controls,Both,351,5671881,2.48
+Controls,Care only,771,14606637,6.38
+Controls,Medication only,284,4537424,1.98
+Controls,Neither,11123,204286957,89.17

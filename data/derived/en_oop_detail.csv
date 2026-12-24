@@ -1,0 +1,5 @@
+﻿layer,n,median,q1,q3,weighted_mean,zero_pct,rx_selfpay_median_pos,burden_ratio_median
+Personal — Cases,322,708.0,219.8,2015.8,1736.6,2.5,149.0,0.009
+Personal — Controls,12529,238.0,5.0,1030.0,1127.8,25.2,78.0,0.003
+Family — Case families,301,1513.0,365.0,3812.0,3031.5,0.8,,0.018
+Family — Control families,8057,720.0,115.0,2364.0,2242.9,11.7,,0.011
