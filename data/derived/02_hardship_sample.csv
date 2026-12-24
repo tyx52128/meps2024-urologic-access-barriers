@@ -1,0 +1,5 @@
+﻿var,present,n_total,n_valid,pct_valid,n_reserved
+PROBPY42,True,19140,18843,98.4,297
+CRFMPY42,True,19140,18719,97.8,421
+PYUNBL42,True,19140,1493,7.8,17647
+MEDDEBT42,True,19140,18627,97.3,513
