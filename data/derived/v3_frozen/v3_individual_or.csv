@@ -1,0 +1,6 @@
+"outcome","n","case_pos","ctrl_pos","total_pos","case_wpct","ctrl_wpct","crude_or","crude_lo","crude_hi","adj_or","adj_lo","adj_hi","p_case","epv"
+"Delayed medical care",12807,20,1008,1028,5.94,8.02,0.73,0.43,1.24,0.83,0.47,1.46,0.522,73.4
+"Could not afford medical care",12819,4,552,556,1.4,4.33,0.31,0.11,0.93,0.34,0.11,1.04,0.0594,39.7
+"Delayed prescription medicines",12827,17,534,551,5.37,3.86,1.41,0.83,2.4,1.28,0.71,2.31,0.413,39.4
+"Could not afford prescription medicines",12823,13,461,474,3.75,3.18,1.19,0.64,2.2,1.03,0.52,2.05,0.93,33.9
+"Any access barrier (composite)",12837,30,1406,1436,9.33,10.85,0.85,0.55,1.29,0.9,0.57,1.42,0.648,102.6

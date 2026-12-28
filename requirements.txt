@@ -1,0 +1,7 @@
+# Python 3.13
+# Install: pip install -r requirements.txt
+pandas
+numpy
+statsmodels
+matplotlib
+python-docx

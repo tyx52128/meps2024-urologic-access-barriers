@@ -1,0 +1,9 @@
+"outcome","restriction","n","case_pos","ctrl_pos","total_pos","epv_fixed11","epv_actual","P_est","aor","lo","hi","p","logor"
+"Difficulty paying bills","full",6523,11,490,501,45.5,45.5,11,0.802,0.395,1.63,0.54,-0.2204
+"Difficulty paying bills","refage_ge45",4229,9,310,319,29,29,11,0.693,0.321,1.496,0.348,-0.3663
+"Bills paid in installments","full",6496,28,748,776,70.5,70.5,11,1.118,0.634,1.971,0.698,0.1116
+"Bills paid in installments","refage_ge45",4208,23,456,479,43.5,43.5,11,0.905,0.5,1.638,0.74,-0.0998
+"Medical debt","full",6471,29,830,859,78.1,78.1,11,1.042,0.607,1.787,0.882,0.0407
+"Medical debt","refage_ge45",4192,24,510,534,48.5,48.5,11,0.88,0.502,1.544,0.653,-0.128
+"Unable to pay family bills (all-family denominator)","full",6524,5,253,258,23.5,23.5,11,0.545,0.193,1.539,0.25,-0.6072
+"Unable to pay family bills (all-family denominator)","refage_ge45",4227,4,156,160,14.5,14.5,11,0.444,0.147,1.344,0.149,-0.8118

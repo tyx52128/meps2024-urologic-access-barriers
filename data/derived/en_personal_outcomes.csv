@@ -1,0 +1,13 @@
+"group","outcome","line","valid_n","positive_n","weighted_pct","oop_median_positive","oop_weighted_mean","oop_zero_pct"
+"Cases","Any access barrier","Composite",322,30,9.3,NA,NA,NA
+"Cases","Delayed medical care","Medical",322,20,5.9,NA,NA,NA
+"Cases","Could not afford medical care","Medical",322,4,1.4,NA,NA,NA
+"Cases","Delayed prescription medicines","Prescription",322,17,5.4,NA,NA,NA
+"Cases","Could not afford medicines","Prescription",322,13,3.7,NA,NA,NA
+"Cases","Personal out-of-pocket expenditure","Expenditure",322,313,97.5,745,1736.6,2.5
+"Controls","Any access barrier","Composite",12529,1406,10.8,NA,NA,NA
+"Controls","Delayed medical care","Medical",12485,1008,8,NA,NA,NA
+"Controls","Could not afford medical care","Medical",12497,552,4.3,NA,NA,NA
+"Controls","Delayed prescription medicines","Prescription",12505,534,3.9,NA,NA,NA
+"Controls","Could not afford medicines","Prescription",12501,461,3.2,NA,NA,NA
+"Controls","Personal out-of-pocket expenditure","Expenditure",12529,9563,74.8,500,1127.8,25.2

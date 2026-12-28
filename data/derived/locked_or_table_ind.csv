@@ -1,0 +1,9 @@
+﻿outcome,primary,n,case_pos,ctrl_pos,case_pct,ctrl_pct,crude_or,crude_lo,crude_hi,adj_or,adj_lo,adj_hi,p_case,epv,sig,note
+Difficulty paying bills,Secondary,12788,14,953,5.3,7.5,0.68,0.52,0.88,0.71,0.37,1.38,0.314,69.1,No,
+Bills paid in installments,Secondary,12707,38,1654,12.9,14.4,0.88,0.73,1.05,0.98,0.62,1.53,0.912,120.9,No,
+Medical debt,Secondary,12651,39,1783,13.3,15.5,0.83,0.7,0.99,0.91,0.59,1.4,0.677,130.1,No,
+Delayed medical care,Secondary,12807,20,1008,5.9,8.0,0.73,0.56,0.94,0.83,0.47,1.46,0.522,73.4,No,
+Could not afford medical care,Secondary,12819,4,552,1.4,4.3,0.27,0.1,0.73,0.34,0.11,1.04,0.0594,39.7,No,"Fewer than 5 events in a group; estimate unstable, CI very wide"
+Delayed prescription medicines,Secondary,12827,17,534,5.4,3.9,1.41,1.03,1.94,1.28,0.71,2.31,0.413,39.4,No,
+Could not afford medicines,Secondary,12823,13,461,3.7,3.2,1.19,0.65,2.18,1.03,0.52,2.05,0.93,33.9,No,
+"Any access barrier (composite, primary)",Primary,12851,30,1406,9.3,10.8,0.85,0.55,1.29,0.9,0.57,1.42,0.647,102.6,No,

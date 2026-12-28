@@ -1,0 +1,9 @@
+"sample","outcome","n","case_pos","ctrl_pos","total_pos","case_wpct","ctrl_wpct","crude_or","crude_lo","crude_hi","adj_or","adj_lo","adj_hi","p_case","epv"
+"primary_noCancer","Difficulty paying bills",6523,11,490,501,5.4,7.61,0.69,0.35,1.37,0.8,0.39,1.63,0.54,45.5
+"primary_noCancer","Bills paid in installments",6496,28,748,776,12.52,12.75,0.98,0.57,1.69,1.12,0.63,1.97,0.698,70.5
+"primary_noCancer","Medical debt",6471,29,830,859,13.12,14.2,0.91,0.54,1.54,1.04,0.61,1.79,0.882,78.1
+"primary_noCancer","Unable to pay family bills (all-family denominator)",6524,5,253,258,2.02,4.19,0.47,0.17,1.3,0.54,0.19,1.54,0.25,23.5
+"sensitivity_allFamilies","Difficulty paying bills",8332,14,621,635,5.36,7.64,0.68,0.37,1.28,0.81,0.43,1.53,0.513,57.7
+"sensitivity_allFamilies","Bills paid in installments",8297,35,979,1014,12.5,12.97,0.96,0.6,1.53,1.05,0.65,1.69,0.852,92.2
+"sensitivity_allFamilies","Medical debt",8257,36,1064,1100,12.98,14.26,0.9,0.57,1.42,1,0.63,1.59,0.993,100
+"sensitivity_allFamilies","Unable to pay family bills (all-family denominator)",8334,6,308,314,2.17,4.04,0.53,0.21,1.34,0.66,0.25,1.7,0.382,28.5

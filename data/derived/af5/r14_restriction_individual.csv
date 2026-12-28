@@ -1,0 +1,16 @@
+"outcome","restriction","n","case_pos","ctrl_pos","total_pos","epv_fixed14","epv_actual","P_est","aor","lo","hi","p","logor"
+"Delayed medical care","full",12807,20,1008,1028,73.4,73.4,14,0.833,0.474,1.464,0.522,-0.1829
+"Delayed medical care","age_p1p99_23-85",11962,20,964,984,70.3,70.3,14,0.843,0.479,1.484,0.551,-0.171
+"Delayed medical care","age_ge45",7513,17,520,537,38.4,38.4,14,0.974,0.515,1.84,0.934,-0.0267
+"Could not afford medical care","full",12819,4,552,556,39.7,39.7,14,0.343,0.113,1.044,0.0594,-1.0704
+"Could not afford medical care","age_p1p99_23-85",11971,4,535,539,38.5,38.5,14,0.348,0.113,1.065,0.0641,-1.0568
+"Could not afford medical care","age_ge45",7518,3,314,317,22.6,22.6,14,0.33,0.095,1.148,0.0809,-1.11
+"Delayed prescription medicines","full",12827,17,534,551,39.4,39.4,14,1.279,0.707,2.312,0.413,0.2459
+"Delayed prescription medicines","age_p1p99_23-85",11979,17,517,534,38.1,38.1,14,1.283,0.71,2.32,0.407,0.2494
+"Delayed prescription medicines","age_ge45",7518,14,339,353,25.2,25.2,14,1.138,0.594,2.177,0.695,0.129
+"Could not afford prescription medicines","full",12823,13,461,474,33.9,33.9,14,1.031,0.518,2.051,0.93,0.0307
+"Could not afford prescription medicines","age_p1p99_23-85",11976,13,449,462,33,33,14,1.031,0.519,2.048,0.931,0.0301
+"Could not afford prescription medicines","age_ge45",7515,12,307,319,22.8,22.8,14,1.155,0.568,2.348,0.689,0.1439
+"Any access barrier (composite)","full",12837,30,1406,1436,102.6,102.6,14,0.899,0.568,1.424,0.648,-0.1064
+"Any access barrier (composite)","age_p1p99_23-85",11987,30,1347,1377,98.4,98.4,14,0.911,0.574,1.445,0.69,-0.0933
+"Any access barrier (composite)","age_ge45",7524,26,790,816,58.3,58.3,14,1.006,0.604,1.674,0.982,0.0058

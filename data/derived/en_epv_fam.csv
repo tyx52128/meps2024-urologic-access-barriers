@@ -1,0 +1,5 @@
+"outcome","variable","case_families","positive"
+"付账单困难","PROBPY42_fam",301,14
+"账单分期支付","CRFMPY42_fam",301,36
+"有医疗债务","MEDDEBT42_fam",301,36
+"无力付账单(备注)","PYUNBL42_fam",301,6

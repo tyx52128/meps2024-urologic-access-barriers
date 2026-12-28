@@ -1,0 +1,5 @@
+"outcome","primary","n","case_pos","ctrl_pos","total_pos","p_model","crude_or","crude_lo","crude_hi","adj_or","adj_lo","adj_hi","p_case","epv","sig"
+"Difficulty paying bills","Primary",8332,14,622,636,11,0.68,0.37,1.28,0.81,0.43,1.52,0.503,57.8,"No"
+"Bills paid in installments","Secondary",8297,36,982,1018,11,1.04,0.65,1.64,1.12,0.69,1.81,0.643,92.5,"No"
+"Medical debt","Secondary",8358,36,1064,1100,11,0.9,0.57,1.43,1,0.63,1.6,0.983,100,"No"
+"Unable to pay bills (supplementary)","Secondary",637,6,309,315,11,0.61,0.17,2.17,0.7,0.22,2.22,0.536,28.6,"No"

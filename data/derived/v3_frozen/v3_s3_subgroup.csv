@@ -1,0 +1,29 @@
+﻿group,outcome,n,valid,positive,wpct
+Stone only,Difficulty paying bills,112,112,8,6.7
+Stone only,Bills paid in installments,112,111,19,18.6
+Stone only,Medical debt,112,111,20,19.4
+Stone only,Delayed medical care,112,112,10,9.8
+Stone only,Could not afford medical care,112,112,3,2.7
+Stone only,Delayed prescription medicines,112,112,8,8.1
+Stone only,Could not afford medicines,112,112,6,4.9
+BPH only,Difficulty paying bills,207,207,6,4.4
+BPH only,Bills paid in installments,207,207,19,9.5
+BPH only,Medical debt,207,206,19,9.6
+BPH only,Delayed medical care,207,207,10,3.6
+BPH only,Could not afford medical care,207,207,1,0.6
+BPH only,Delayed prescription medicines,207,207,9,3.8
+BPH only,Could not afford medicines,207,207,7,3.1
+Both,Difficulty paying bills,3,3,0,0.0
+Both,Bills paid in installments,3,3,0,0.0
+Both,Medical debt,3,3,0,0.0
+Both,Delayed medical care,3,3,0,0.0
+Both,Could not afford medical care,3,3,0,0.0
+Both,Delayed prescription medicines,3,3,0,0.0
+Both,Could not afford medicines,3,3,0,0.0
+Main2 all cases,Difficulty paying bills,322,322,14,5.3
+Main2 all cases,Bills paid in installments,322,321,38,12.9
+Main2 all cases,Medical debt,322,320,39,13.3
+Main2 all cases,Delayed medical care,322,322,20,5.9
+Main2 all cases,Could not afford medical care,322,322,4,1.4
+Main2 all cases,Delayed prescription medicines,322,322,17,5.4
+Main2 all cases,Could not afford medicines,322,322,13,3.7

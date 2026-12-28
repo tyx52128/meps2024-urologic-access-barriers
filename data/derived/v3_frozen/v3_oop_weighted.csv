@@ -1,0 +1,5 @@
+"layer","n","q1","median","q3","weighted_mean","zero_pct","rx_median_pos","burden_median"
+"Personal cases",322,248,722,1956,1736.6,2.5,156,0.0094
+"Personal controls",12529,0,219,972,1127.8,25.2,73,0.0024
+"Family cases (all members)",246,354,1417,3475,2484.6,1,207,0.0182
+"Family controls (all members)",6301,108,689,2376,2215.3,11.9,104,0.0093

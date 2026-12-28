@@ -1,0 +1,13 @@
+"metric","value"
+"case_age_P01",23
+"case_age_P05",32
+"case_age_P50",68
+"case_age_P95",83
+"case_age_P99",85
+"ctrl_age_P01",18
+"ctrl_age_P50",44
+"ctrl_age_P99",85
+"ctrl_wtprop_within_case_P01_P99",0.9086
+"case_wtprop_within_ctrl_P01_P99",1
+"ctrl_wtprop_age_ge45",0.4852
+"case_wtprop_age_ge45",0.8675

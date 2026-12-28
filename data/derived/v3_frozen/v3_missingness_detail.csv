@@ -1,0 +1,18 @@
+﻿label,var,n,code-1,code-7,code-8,other/NA,valid,missing%
+Delayed medical care,DLAYCA42,12851,3,7,34,0,12807,0.34
+Could not afford medical care,AFRDCA42,12851,3,5,24,0,12819,0.25
+Delayed prescription medicines,DLAYPM42,12851,3,4,17,0,12827,0.19
+Could not afford medicines,AFRDPM42,12851,3,4,21,0,12823,0.22
+Difficulty paying bills (family),PROBPY42,12851,2,13,48,0,12788,0.49
+Bills installments (family),CRFMPY42,12851,2,14,128,0,12707,1.12
+Medical debt (family),MEDDEBT42,12851,2,7,47,144,12651,1.56
+Access supplement eligibility,ACCELI42,12851,3,0,0,0,12848,0.02
+Age,age,12851,0,0,0,0,12851,0.0
+Sex,SEX,12851,0,0,0,0,12851,0.0
+Race,RACETHX,12851,0,0,0,0,12851,0.0
+Insurance,INSURC24,12851,0,0,0,0,12851,0.0
+Poverty category,POVCAT24,12851,0,0,0,0,12851,0.0
+Chronic count,chronic_count,12851,0,0,0,0,12851,0.0
+Personal OOP,TOTSLF24,12851,0,0,0,0,12851,0.0
+Rx self-pay,RXSLF24,12851,0,0,0,0,12851,0.0
+Family income,FAMINC24,12851,0,0,0,0,12851,0.0

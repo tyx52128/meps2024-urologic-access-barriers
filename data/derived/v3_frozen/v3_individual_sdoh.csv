@@ -1,0 +1,71 @@
+"outcome","term","or","lo","hi","p"
+"Delayed medical care","case",0.83,0.47,1.46,0.522
+"Delayed medical care","age",0.98,0.97,0.99,2.39e-11
+"Delayed medical care","SEX2",1.39,1.2,1.6,1.08e-05
+"Delayed medical care","RACETHX2",1.18,0.95,1.47,0.142
+"Delayed medical care","RACETHX3",0.85,0.62,1.17,0.314
+"Delayed medical care","RACETHX4",1.14,0.74,1.76,0.541
+"Delayed medical care","RACETHX5",1.24,0.79,1.94,0.344
+"Delayed medical care","ins3Public",0.72,0.57,0.91,0.00557
+"Delayed medical care","ins3Uninsured",2.79,2.05,3.8,8.26e-10
+"Delayed medical care","POVCAT242",1.17,0.73,1.86,0.52
+"Delayed medical care","POVCAT243",0.95,0.73,1.25,0.73
+"Delayed medical care","POVCAT244",0.96,0.73,1.27,0.797
+"Delayed medical care","POVCAT245",0.5,0.36,0.69,3.75e-05
+"Delayed medical care","chronic_count",1.32,1.25,1.39,4.76e-18
+"Could not afford medical care","case",0.34,0.11,1.04,0.0594
+"Could not afford medical care","age",0.98,0.97,0.99,5.42e-07
+"Could not afford medical care","SEX2",1.48,1.22,1.81,0.000133
+"Could not afford medical care","RACETHX2",1.2,0.88,1.64,0.248
+"Could not afford medical care","RACETHX3",0.93,0.64,1.34,0.687
+"Could not afford medical care","RACETHX4",1.1,0.53,2.29,0.797
+"Could not afford medical care","RACETHX5",1.26,0.77,2.06,0.359
+"Could not afford medical care","ins3Public",0.7,0.51,0.98,0.0381
+"Could not afford medical care","ins3Uninsured",3.75,2.61,5.38,2.63e-11
+"Could not afford medical care","POVCAT242",1.04,0.61,1.76,0.898
+"Could not afford medical care","POVCAT243",0.98,0.68,1.41,0.913
+"Could not afford medical care","POVCAT244",0.71,0.51,0.99,0.0465
+"Could not afford medical care","POVCAT245",0.32,0.22,0.47,2.88e-08
+"Could not afford medical care","chronic_count",1.37,1.28,1.47,3.53e-16
+"Delayed prescription medicines","case",1.28,0.71,2.31,0.413
+"Delayed prescription medicines","age",0.98,0.98,0.99,5.71e-06
+"Delayed prescription medicines","SEX2",1.76,1.4,2.22,3.56e-06
+"Delayed prescription medicines","RACETHX2",1.29,0.93,1.81,0.131
+"Delayed prescription medicines","RACETHX3",1.11,0.75,1.63,0.609
+"Delayed prescription medicines","RACETHX4",0.94,0.48,1.81,0.844
+"Delayed prescription medicines","RACETHX5",1.21,0.69,2.1,0.504
+"Delayed prescription medicines","ins3Public",0.83,0.61,1.12,0.215
+"Delayed prescription medicines","ins3Uninsured",2.78,1.87,4.14,1.05e-06
+"Delayed prescription medicines","POVCAT242",0.95,0.51,1.78,0.879
+"Delayed prescription medicines","POVCAT243",0.81,0.56,1.17,0.261
+"Delayed prescription medicines","POVCAT244",0.78,0.55,1.12,0.184
+"Delayed prescription medicines","POVCAT245",0.45,0.3,0.67,0.000116
+"Delayed prescription medicines","chronic_count",1.49,1.41,1.58,1.66e-29
+"Could not afford prescription medicines","case",1.03,0.52,2.05,0.93
+"Could not afford prescription medicines","age",0.99,0.98,0.99,0.000305
+"Could not afford prescription medicines","SEX2",2.02,1.54,2.66,9.62e-07
+"Could not afford prescription medicines","RACETHX2",1.22,0.89,1.66,0.211
+"Could not afford prescription medicines","RACETHX3",1.18,0.83,1.69,0.357
+"Could not afford prescription medicines","RACETHX4",1.02,0.46,2.24,0.97
+"Could not afford prescription medicines","RACETHX5",1.52,0.88,2.62,0.129
+"Could not afford prescription medicines","ins3Public",0.91,0.65,1.27,0.576
+"Could not afford prescription medicines","ins3Uninsured",3.02,2.01,4.55,3.58e-07
+"Could not afford prescription medicines","POVCAT242",0.72,0.41,1.27,0.261
+"Could not afford prescription medicines","POVCAT243",0.78,0.52,1.17,0.222
+"Could not afford prescription medicines","POVCAT244",0.72,0.5,1.04,0.0825
+"Could not afford prescription medicines","POVCAT245",0.34,0.22,0.52,2.49e-06
+"Could not afford prescription medicines","chronic_count",1.55,1.46,1.64,2.33e-30
+"Any access barrier (composite)","case",0.9,0.57,1.42,0.648
+"Any access barrier (composite)","age",0.98,0.98,0.99,5.43e-12
+"Any access barrier (composite)","SEX2",1.48,1.3,1.68,7.77e-09
+"Any access barrier (composite)","RACETHX2",1.18,0.97,1.44,0.104
+"Any access barrier (composite)","RACETHX3",1.02,0.79,1.31,0.893
+"Any access barrier (composite)","RACETHX4",1.05,0.71,1.56,0.798
+"Any access barrier (composite)","RACETHX5",1.22,0.85,1.75,0.273
+"Any access barrier (composite)","ins3Public",0.83,0.67,1.02,0.0717
+"Any access barrier (composite)","ins3Uninsured",2.85,2.16,3.77,8.83e-12
+"Any access barrier (composite)","POVCAT242",1.08,0.73,1.59,0.698
+"Any access barrier (composite)","POVCAT243",0.96,0.75,1.23,0.768
+"Any access barrier (composite)","POVCAT244",0.92,0.72,1.16,0.459
+"Any access barrier (composite)","POVCAT245",0.52,0.39,0.69,7.28e-06
+"Any access barrier (composite)","chronic_count",1.37,1.3,1.44,3.88e-26
