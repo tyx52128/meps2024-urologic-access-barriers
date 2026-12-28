@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# R
+.Rhistory
+.Rproj.user/
+
+# Raw MEPS microdata (downloaded separately; do not commit)
+*.dta
+*.sav
+
+# Local scratch / backups
+*.bak
+*.bak_*
+tmp_check/
+
+# Office binaries and archives (manuscript/tables stay in the submission package, not the repo)
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.zip
+~$*
