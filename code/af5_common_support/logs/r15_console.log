@@ -1,0 +1,74 @@
+FULL covariate-complete frame n = 12851  cases = 322 
+covariate-complete: 12851 
+Case age quantiles:
+P01 P05 P50 P95 P99 
+ 23  32  68  83  85 
+Ctrl:
+P01 P50 P99 
+ 18  44  85 
+CUT POINTS: 23 85  (r14/Stata used 23 85)
+Warning message:
+In eval(family$initialize) : non-integer #successes in a binomial glm!
+
+===== FULL SMD vs frozen Table 1 (3dp) =====
+              frozen_Table1 r15_full   diff
+age                   1.127    1.127  2e-04
+chronic_count         0.804    0.804 -2e-04
+RACETHX2              0.406    0.406 -5e-04
+RACETHX1             -0.261   -0.261  0e+00
+RACETHX3             -0.242   -0.242  1e-04
+RACETHX4             -0.083   -0.083 -2e-04
+RACETHX5             -0.028   -0.028  0e+00
+ins3Private          -0.287   -0.287  2e-04
+ins3Public            0.438    0.438  1e-04
+ins3Uninsured        -0.288   -0.288  4e-04
+POVCAT24_1           -0.037   -0.038 -5e-04
+POVCAT24_2           -0.024   -0.024 -2e-04
+POVCAT24_3           -0.028   -0.028  3e-04
+POVCAT24_4            0.115    0.115  0e+00
+POVCAT24_5           -0.059   -0.059  3e-04
+MAX ABS DIFF vs Table1: 5e-04 
+ALL WITHIN 0.0006 (3dp rounding): TRUE 
+
+===== AGE OVERLAP =====
+                          metric   value
+                    case_age_P01 23.0000
+                    case_age_P05 32.0000
+                    case_age_P50 68.0000
+                    case_age_P95 83.0000
+                    case_age_P99 85.0000
+                    ctrl_age_P01 18.0000
+                    ctrl_age_P50 44.0000
+                    ctrl_age_P99 85.0000
+ ctrl_wtprop_within_case_P01_P99  0.9086
+ case_wtprop_within_ctrl_P01_P99  1.0000
+            ctrl_wtprop_age_ge45  0.4852
+            case_wtprop_age_ge45  0.8675
+
+===== PS OVERLAP =====
+                        metric  value
+                      case_P01 0.0007
+                      case_P05 0.0031
+                      case_P50 0.0738
+                      case_P95 0.1948
+                      case_P99 0.2601
+                      ctrl_P01 0.0005
+                      ctrl_P05 0.0009
+                      ctrl_P50 0.0077
+                      ctrl_P95 0.0797
+                      ctrl_P99 0.1644
+             common_support_lo 0.0007
+             common_support_hi 0.3426
+         case_wtprop_ps_lt0.01 0.1351
+         ctrl_wtprop_ps_lt0.01 0.5721
+         case_wtprop_ps_gt0.99 0.0000
+         ctrl_wtprop_ps_gt0.99 0.0000
+ case_wtprop_in_common_support 1.0000
+ ctrl_wtprop_in_common_support 0.9798
+
+===== MAX |SMD| by layer =====
+      layer abs(smd)
+1  age_ge45   0.8682
+2 age_p1p99   1.0094
+3      full   1.1272
+R15 DONE

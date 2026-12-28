@@ -1,0 +1,173 @@
+PERSONAL COMP frame n = 12837  cases = 322 
+Case age weighted quantiles:
+P01 P05 P50 P95 P99 
+ 23  32  68  83  85 
+                          metric   value
+                    case_age_P01 23.0000
+                    case_age_P05 32.0000
+                    case_age_P50 68.0000
+                    case_age_P95 83.0000
+                    case_age_P99 85.0000
+                    ctrl_age_P01 18.0000
+                    ctrl_age_P50 44.0000
+                    ctrl_age_P99 85.0000
+ ctrl_wtprop_within_case_P01_P99  0.9085
+ case_wtprop_within_ctrl_P01_P99  1.0000
+            ctrl_wtprop_age_ge45  0.4855
+            case_wtprop_age_ge45  0.8675
+
+Max |SMD| by layer (all levels):
+      layer abs(smd)
+1  age_ge45   0.8677
+2 age_p1p99   1.0084
+3      full   1.1264
+Warning message:
+In eval(family$initialize) : non-integer #successes in a binomial glm!
+
+PS overlap:
+                        metric  value
+                      case_P01 0.0007
+                      case_P05 0.0031
+                      case_P50 0.0741
+                      case_P95 0.1950
+                      case_P99 0.2600
+                      ctrl_P01 0.0005
+                      ctrl_P05 0.0010
+                      ctrl_P50 0.0077
+                      ctrl_P95 0.0797
+                      ctrl_P99 0.1644
+             common_support_lo 0.0007
+             common_support_hi 0.3424
+         case_wtprop_ps_lt0.01 0.1351
+         ctrl_wtprop_ps_lt0.01 0.5714
+         case_wtprop_ps_gt0.99 0.0000
+         ctrl_wtprop_ps_gt0.99 0.0000
+ case_wtprop_in_common_support 1.0000
+ ctrl_wtprop_in_common_support 0.9800
+There were 15 warnings (use warnings() to see them)
+
+PERSONAL restriction results:
+                                 outcome     restriction     n case_pos
+                    Delayed medical care            full 12807       20
+                    Delayed medical care age_p1p99_23-85 11962       20
+                    Delayed medical care        age_ge45  7513       17
+           Could not afford medical care            full 12819        4
+           Could not afford medical care age_p1p99_23-85 11971        4
+           Could not afford medical care        age_ge45  7518        3
+          Delayed prescription medicines            full 12827       17
+          Delayed prescription medicines age_p1p99_23-85 11979       17
+          Delayed prescription medicines        age_ge45  7518       14
+ Could not afford prescription medicines            full 12823       13
+ Could not afford prescription medicines age_p1p99_23-85 11976       13
+ Could not afford prescription medicines        age_ge45  7515       12
+          Any access barrier (composite)            full 12837       30
+          Any access barrier (composite) age_p1p99_23-85 11987       30
+          Any access barrier (composite)        age_ge45  7524       26
+ ctrl_pos total_pos epv_fixed14 epv_actual P_est   aor    lo    hi      p
+     1008      1028        73.4       73.4    14 0.833 0.474 1.464 0.5220
+      964       984        70.3       70.3    14 0.843 0.479 1.484 0.5510
+      520       537        38.4       38.4    14 0.974 0.515 1.840 0.9340
+      552       556        39.7       39.7    14 0.343 0.113 1.044 0.0594
+      535       539        38.5       38.5    14 0.348 0.113 1.065 0.0641
+      314       317        22.6       22.6    14 0.330 0.095 1.148 0.0809
+      534       551        39.4       39.4    14 1.279 0.707 2.312 0.4130
+      517       534        38.1       38.1    14 1.283 0.710 2.320 0.4070
+      339       353        25.2       25.2    14 1.138 0.594 2.177 0.6950
+      461       474        33.9       33.9    14 1.031 0.518 2.051 0.9300
+      449       462        33.0       33.0    14 1.031 0.519 2.048 0.9310
+      307       319        22.8       22.8    14 1.155 0.568 2.348 0.6890
+     1406      1436       102.6      102.6    14 0.899 0.568 1.424 0.6480
+     1347      1377        98.4       98.4    14 0.911 0.574 1.445 0.6900
+      790       816        58.3       58.3    14 1.006 0.604 1.674 0.9820
+   logor
+ -0.1829
+ -0.1710
+ -0.0267
+ -1.0704
+ -1.0568
+ -1.1100
+  0.2459
+  0.2494
+  0.1290
+  0.0307
+  0.0301
+  0.1439
+ -0.1064
+ -0.0933
+  0.0058
+
+ALIGNMENT personal (full vs frozen):
+                                 outcome   n.x   n.y n_ok   aor adj_or aor_ok
+          Any access barrier (composite) 12837 12837 TRUE 0.899   0.90   TRUE
+           Could not afford medical care 12819 12819 TRUE 0.343   0.34   TRUE
+ Could not afford prescription medicines 12823 12823 TRUE 1.031   1.03   TRUE
+                    Delayed medical care 12807 12807 TRUE 0.833   0.83   TRUE
+          Delayed prescription medicines 12827 12827 TRUE 1.279   1.28   TRUE
+    lo adj_lo lo_ok    hi adj_hi hi_ok      p p_case p_ok
+ 0.568   0.57  TRUE 1.424   1.42  TRUE 0.6480 0.6480 TRUE
+ 0.113   0.11  TRUE 1.044   1.04  TRUE 0.0594 0.0594 TRUE
+ 0.518   0.52  TRUE 2.051   2.05  TRUE 0.9300 0.9300 TRUE
+ 0.474   0.47  TRUE 1.464   1.46  TRUE 0.5220 0.5220 TRUE
+ 0.707   0.71  TRUE 2.312   2.31  TRUE 0.4130 0.4130 TRUE
+
+FAMILY primary frame n = 6523  case families = 246 
+Family ref_age weighted quantiles:
+case_P01 case_P50 case_P99 ctrl_P50 
+      23       66       85       46 
+
+Family max |SMD| by layer:
+               layer abs(smd)
+1        family_full   0.8578
+2 family_refage_ge45   0.5111
+Warning messages:
+1: In eval(family$initialize) : non-integer #successes in a binomial glm!
+2: In eval(family$initialize) : non-integer #successes in a binomial glm!
+3: In eval(family$initialize) : non-integer #successes in a binomial glm!
+4: In eval(family$initialize) : non-integer #successes in a binomial glm!
+5: In eval(family$initialize) : non-integer #successes in a binomial glm!
+6: In eval(family$initialize) : non-integer #successes in a binomial glm!
+7: In eval(family$initialize) : non-integer #successes in a binomial glm!
+8: In eval(family$initialize) : non-integer #successes in a binomial glm!
+
+FAMILY restriction results:
+                                             outcome restriction    n case_pos
+                             Difficulty paying bills        full 6523       11
+                             Difficulty paying bills refage_ge45 4229        9
+                          Bills paid in installments        full 6496       28
+                          Bills paid in installments refage_ge45 4208       23
+                                        Medical debt        full 6471       29
+                                        Medical debt refage_ge45 4192       24
+ Unable to pay family bills (all-family denominator)        full 6524        5
+ Unable to pay family bills (all-family denominator) refage_ge45 4227        4
+ ctrl_pos total_pos epv_fixed11 epv_actual P_est   aor    lo    hi     p
+      490       501        45.5       45.5    11 0.802 0.395 1.630 0.540
+      310       319        29.0       29.0    11 0.693 0.321 1.496 0.348
+      748       776        70.5       70.5    11 1.118 0.634 1.971 0.698
+      456       479        43.5       43.5    11 0.905 0.500 1.638 0.740
+      830       859        78.1       78.1    11 1.042 0.607 1.787 0.882
+      510       534        48.5       48.5    11 0.880 0.502 1.544 0.653
+      253       258        23.5       23.5    11 0.545 0.193 1.539 0.250
+      156       160        14.5       14.5    11 0.444 0.147 1.344 0.149
+   logor
+ -0.2204
+ -0.3663
+  0.1116
+ -0.0998
+  0.0407
+ -0.1280
+ -0.6072
+ -0.8118
+
+ALIGNMENT family (full vs frozen primary):
+                                             outcome  n.x  n.y n_ok   aor
+                          Bills paid in installments 6496 6496 TRUE 1.118
+                             Difficulty paying bills 6523 6523 TRUE 0.802
+                                        Medical debt 6471 6471 TRUE 1.042
+ Unable to pay family bills (all-family denominator) 6524 6524 TRUE 0.545
+ adj_or aor_ok    lo adj_lo lo_ok    hi adj_hi hi_ok     p p_case p_ok
+   1.12   TRUE 0.634   0.63  TRUE 1.971   1.97  TRUE 0.698  0.698 TRUE
+   0.80   TRUE 0.395   0.39  TRUE 1.630   1.63  TRUE 0.540  0.540 TRUE
+   1.04   TRUE 0.607   0.61  TRUE 1.787   1.79  TRUE 0.882  0.882 TRUE
+   0.54   TRUE 0.193   0.19  TRUE 1.539   1.54  TRUE 0.250  0.250 TRUE
+
+ALL R14 DONE
